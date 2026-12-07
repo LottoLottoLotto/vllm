@@ -41,6 +41,7 @@ MTPModelTypes = Literal[
     "exaone_moe_mtp",
     "qwen3_next_mtp",
     "qwen3_5_mtp",
+    "qwen4_moe",
     "longcat_flash_mtp",
     "mtp",
     "pangu_ultra_moe_mtp",
